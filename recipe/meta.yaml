@@ -3,7 +3,7 @@
 
 package:
   name: r-webmockr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 15138c50d098446d04061248c04b1308dd8577083b9fa92bc3491cdf0a6deadf
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
